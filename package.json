@@ -20,8 +20,8 @@
     "url": "https://github.com/nodists/nodist.git"
   },
   "dependencies": {
-    "@octokit/rest": "^18.12.0",
-    "axios": "^0.27.2",
+    "@octokit/rest": "^22.0.1",
+    "axios": "^0.34.0",
     "bluebird": "^3.7.2",
     "debug": "^4.3.4",
     "mkdirp": "^1.0.4",
@@ -32,7 +32,7 @@
     "request": "~2.88.0",
     "rimraf": "^3.0.2",
     "semver": "^7.3.7",
-    "tar": "^6.1.11"
+    "tar": "^8.0.2"
   },
   "devDependencies": {
     "node-unzip-2": "^0.2.8",
